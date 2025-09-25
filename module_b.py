@@ -1,2 +1,3 @@
+
 def func():
-    return "Модуль B работает"
+    raise Exception("Ошибка в модуле B!")
